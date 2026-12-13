@@ -1,0 +1,42 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+backend/.venv/
+.venv/
+
+# Local Storage & Secrets
+backend/storage/
+*.db
+*.sqlite
+*.sqlite3
+.env
+backend/.env
+frontend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+.env.*
+!.env.example
+
+# Frontend build files
+frontend/.next/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+
+# Python
+venv/
+*.tsbuildinfo
